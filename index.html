@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine</title>
+<style>
+body{
+    background-color:#ffb6c1;
+    text-align:center;
+    font-family:sans-serif;
+}
+.box{
+    margin-top:100px;
+}
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border-radius:20px;
+    border:none;
+    margin:10px;
+    cursor:pointer;
+}
+.yes{
+    background-color:#ff4d6d;
+    color:white;
+}
+.no{
+    background-color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Сайн уу ❤️<br>Миний Валентин болох уу?</h2>
+
+<button class="yes" onclick="alert('Ёооё ❤️ Баярлалаа!')">
+ТИЙМ ЭЭ, МЭДЭЭЖ
+</button>
+
+<button class="no" onmouseover="moveButton(this)">
+ҮГҮЙ ЭЭ
+</button>
+</div>
+
+<script>
+function moveButton(btn){
+    btn.style.position="absolute";
+    btn.style.top=Math.random()*500+"px";
+    btn.style.left=Math.random()*500+"px";
+}
+</script>
+
+</body>
+</html>
